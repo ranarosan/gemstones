@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo -u postgres initdb --locale=C.UTF-8 --encoding=UTF8 -D '/var/lib/postgres/data')",
+      "Bash(npx prisma *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -c /tmp/cookies.txt http://localhost:3000/api/auth/csrf)",
+      "Bash(xargs -r kill -9)",
+      "Bash(kill -9 53669)"
+    ],
+    "additionalDirectories": [
+      "/home/ghost/Desktop/Prash/gemstones/Images"
+    ]
+  }
+}
